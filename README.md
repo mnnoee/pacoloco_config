@@ -67,7 +67,7 @@ sudo cp pacoloco.yaml /etc/pacoloco.yaml
 sudo docker restart pacoloco
 ```
 
-> **Note**: Ensure that the `/var/cache/pacoloco` directory (or whichever you set in the config) exists and is writable.
+> **Note** Ensure that the `/var/cache/pacoloco` directory (or whichever you set in the config) exists and is writable.
 
 ---
 
