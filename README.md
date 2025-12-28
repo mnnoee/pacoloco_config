@@ -190,7 +190,7 @@ This ensures that "hot" package updates are already cached by the morning.
 
 ## !! Tips for Users in Russia !!
 
-Some CDNs and foreign mirrors (especially ALHP) may be **unavailable** due to ISP-level blocking (TSPU). ([more detailed](https://ru.wikipedia.org/wiki/Технические_средства_противодействия_угрозам)).
+Some CDNs and foreign mirrors (especially ALHP) may be **unavailable** due to ISP-level blocking (ТСПУ). ([more detailed](https://ru.wikipedia.org/wiki/Технические_средства_противодействия_угрозам)).
 
 **What to do:**
 
