@@ -2,10 +2,10 @@
   LANGUAGE SWITCH
   Переводы:
   - EN: README.md
-  - RU: README.ru.md
+  - RU: README_ru.md
 -->
 
-[English](README.md) | [Русский](README.ru.md)
+[English](README.md) | [Русский](README_ru.md)
 
 # Pacoloco: Кеширующий прокси для Arch Linux
 
