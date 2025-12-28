@@ -1,3 +1,7 @@
+# Pacoloco Setup: High-Performance Caching for Arch Linux
+
+> **Optimized configuration for Pacoloco to cache Official, ALHP, and Chaotic-AUR repositories.**
+
 <!-- 
   LANGUAGE SWITCH
   Переводы:
