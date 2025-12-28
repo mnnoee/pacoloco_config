@@ -1,0 +1,26 @@
+port: 9129
+cache_dir: /var/cache/pacoloco
+user_agent: Pacoloco/1.7
+download_timeout: 3600
+
+repos:
+  archlinux:
+    urls:
+    - http://ftp.halifax.rwth-aachen.de/archlinux
+    - https://berlin.mirror.pkgbuild.com
+    - https://mirror.yandex.ru/archlinux
+
+  chaotic-aur:
+    urls:
+      - https://geo-mirror.chaotic.cx
+
+  alhp:
+    urls:
+     - https://mirror.sunred.org/alhp
+     - https://alhp.dev/
+     - https://mirrors.shanghaitech.edu.cn/alhp
+
+prefetch:
+  cron: "0 0 3 * * *"
+  ttl_unaccessed_in_days: 90
+  ttl_unupdated_in_days: 90
